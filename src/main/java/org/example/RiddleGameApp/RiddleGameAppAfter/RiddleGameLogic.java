@@ -42,8 +42,8 @@ class RiddleGameLogic {
                 if (userAnswer.equalsIgnoreCase(riddle.getAnswer())) {
                     System.out.println("Correct!");
                     score++;
-                    System.out.println("Chances left: " + chances); // show chances after correct answer
-                    answeredCorrectly = true; // exit loop for this riddle
+                    System.out.println("Chances left: " + chances); // show chances after correct answer and also shows chances when getting answer wrong
+                    answeredCorrectly = true; // exit loop for this riddle to move on to next one in list
                 } else {
                     chances--;
                     System.out.println("Wrong! Chances left: " + chances);
@@ -53,7 +53,7 @@ class RiddleGameLogic {
                         String hintResponse = scanner.nextLine().trim().toLowerCase();
                         if (hintResponse.equals("yes")) {
                             System.out.println(riddle.getHint());
-                            // After hint, loop continues → player can try again
+                            // Score remains unchanged when agreeing to take hint
                         }
                     }
                 }
