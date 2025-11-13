@@ -1,0 +1,5 @@
+Which language is used for Android app development?|Python,Java,Swift,Ruby|2
+What is the capital of France?|Berlin,London,Paris,Madrid|3
+Which company developed Java?|Microsoft,Apple,Sun Microsystems,IBM|3
+What is the capital city of the UK?|York,Leeds,London,Apple|3
+How many fingers do you have on both hands?|1,22,14,10|4
